@@ -1,1 +1,1 @@
-window.DEMONGAMEZ_API = ''; // Set your deployed HTTPS backend URL here.
+window.DEMONGAMEZ_API = 'https://demongamez-backend.onrender.com';
