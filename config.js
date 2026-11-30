@@ -1,1 +1,1 @@
-window.SENKUPAY_API = 'http://localhost:8080'; // Replace with your deployed HTTPS backend URL.
+window.DEMONGAMEZ_API = ''; // Set your deployed HTTPS backend URL here.
